@@ -4,6 +4,7 @@ import Header from '@/components/Header'
 import Hero from '@/components/Hero'
 import About from '@/components/About'
 import Services from '@/components/Services'
+import Trajectory from '@/components/Trajectory'
 import FAQ from '@/components/FAQ'
 import CTA from '@/components/CTA'
 import Footer from '@/components/Footer'
@@ -118,6 +119,7 @@ export default async function HomePage({ params }: Props) {
       <div className="relative z-10">
         <About content={content.about} lang={lang} />
         <Services content={content.services} />
+        <Trajectory content={content.trajectory} />
         <FAQ content={content.faq} />
         <CTA lang={lang} content={content.cta} />
         <Footer content={content.footer} />

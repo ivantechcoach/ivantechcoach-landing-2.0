@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ivan Tech Coach — Vista previa de rediseño (no es el sitio real)</title>
+<style>
+:root{--bg:#040506;--bg2:#0d0f12;--card:#121418;--el:#1b1d22;--text:#faf9f6;--soft:#a0a3ab;--muted:#868a93;--bd:rgba(255,255,255,.08);--bds:rgba(255,255,255,.16);--pri:#10b981;--vio:#cbb0f7;--cta:#faf9f6;--ctat:#040506}
+[data-theme=light]{--bg:#f3f1ed;--bg2:#e9e5de;--card:#fff;--el:#f7f5f0;--text:#181011;--soft:#4a4546;--muted:#655f60;--bd:#d8d4ce;--bds:#181011;--pri:#047857;--vio:#5b21b6;--cta:#181011;--ctat:#faf9f6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif}
+.mono{font-family:ui-monospace,"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.pv{position:sticky;top:0;z-index:9;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 24px;background:var(--bg2);border-bottom:1px solid var(--bd)}
+.pv button{font:inherit;font-size:14px;padding:6px 14px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--text);cursor:pointer}
+.pv button:hover{border-color:var(--pri)}.sp{flex:1}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+nav.top{display:flex;align-items:center;gap:24px;padding:20px 0;border-bottom:1px solid var(--bd)}
+nav.top a{color:var(--soft);text-decoration:none;font-size:14px}nav.top a:hover{color:var(--text)}
+.logo{font-weight:650;color:var(--text)!important;letter-spacing:-.02em}
+.hero{padding:96px 0 72px;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:end}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding:56px 0}}
+h1{font-size:clamp(44px,7.4vw,92px);line-height:1;letter-spacing:-.045em;font-weight:650;margin:20px 0 24px}
+h2{font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-.03em;font-weight:650;margin:12px 0 0}
+.pri{color:var(--pri)}.vio{color:var(--vio)}.sub{color:var(--soft);max-width:60ch;font-size:18px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-size:14px;font-weight:500;text-decoration:none;margin:12px 10px 0 0;border:1px solid var(--bds);color:var(--text);transition:border-color .15s,background .15s}
+.btn.p{background:var(--cta);color:var(--ctat);border-color:var(--cta)}.btn:hover{border-color:var(--pri)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px}
+.badge{display:inline-flex;gap:8px;align-items:center;padding:6px 12px;border:1px solid var(--bd);border-radius:999px;background:var(--card);color:var(--soft)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--pri)}
+.portrait{aspect-ratio:4/5;display:grid;place-items:center;color:var(--muted);text-align:center;padding:24px;border-style:dashed}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--bd);border:1px solid var(--bd);border-radius:12px;overflow:hidden}
+.kpi div{background:var(--card);padding:20px}.kpi b{display:block;font-size:34px;letter-spacing:-.03em;line-height:1.1}
+section.s{padding:88px 0;border-top:1px solid var(--bd)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:40px}
+.bento .card{padding:28px;transition:border-color .15s}.bento .card:hover{border-color:var(--pri)}
+.b1{grid-column:span 4}.b2{grid-column:span 2}.b3{grid-column:span 2}.b4{grid-column:span 4}
+@media(max-width:900px){.bento>*{grid-column:span 6!important}}
+.bento h3{margin:10px 0 8px;font-size:22px;letter-spacing:-.02em}.bento p{margin:0;color:var(--soft)}
+.tag{display:inline-block;margin:14px 6px 0 0;padding:3px 10px;border:1px solid var(--bd);border-radius:999px;color:var(--muted)}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border-top:1px solid var(--bds)}
+@media(max-width:900px){.tl{grid-template-columns:1fr}}
+.tl div{padding:24px 24px 0 0}.tl .n{color:var(--pri)}.tl h3{margin:8px 0;font-size:20px}.tl p{margin:0;color:var(--soft)}
+.ai2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}@media(max-width:900px){.ai2{grid-template-columns:1fr}}
+.ai2 .card{padding:28px}.ai2 ul{margin:12px 0 0;padding-left:18px;color:var(--soft)}
+.cta{padding:96px 0;text-align:left}
+footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--muted);font-size:14px}
+footer b{color:var(--pri);font-weight:600}
+@media(prefers-reduced-motion:no-preference){.dot{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.35}}}
+:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+</style></head><body>
+<div class="pv" role="toolbar" aria-label="Controles de vista previa">
+<span class="mono">Vista previa de rediseño · no es el sitio real</span><span class="sp"></span>
+<button id="th" aria-label="Cambiar tema">Tema: oscuro</button></div>
+
+<div class="wrap">
+<nav class="top" aria-label="Principal"><a class="logo" href="#">Ivan Tech Coach</a><span class="sp" style="flex:1"></span>
+<a href="#servicios">Servicios</a><a href="#trayectoria">Trayectoria</a><a href="#ia">Cómo uso la IA</a><a href="#contacto">Contacto</a></nav>
+
+<header class="hero">
+<div>
+<span class="badge mono"><span class="dot"></span> Contenido asistido por IA · revisado por una persona</span>
+<h1>Tecnología e IA <span class="pri">sin fricción.</span></h1>
+<p class="sub">Integro modelos de IA sobre infraestructuras TI reales, seguras y ordenadas. Más de 20 años de sistemas, redes y ciberseguridad detrás de cada recomendación.</p>
+<a class="btn p" href="#contacto">Solicitar diagnóstico técnico</a><a class="btn" href="#servicios">Ver servicios</a>
+</div>
+<div class="card portrait mono">[ Espacio para tu foto profesional<br>o retrato real ]<br><br>Un rostro humano junto a la IA<br>refuerza confianza y transparencia</div>
+</header>
+
+<div class="kpi" aria-label="Métricas verificadas">
+<div><b class="pri">20+</b><span class="mono">Años de experiencia</span></div>
+<div><b>95%</b><span class="mono">FCR</span></div>
+<div><b>-30%</b><span class="mono">Coste de hardware</span></div>
+<div><b>-25%</b><span class="mono">Inactividad</span></div>
+<div><b>+200 GB</b><span class="mono">Migración SharePoint/OneDrive</span></div>
+</div>
+
+<section class="s" id="servicios"><span class="mono vio">Matriz de capacidades</span><h2>Servicios donde la IA se apoya en infraestructura real</h2>
+<div class="bento">
+<article class="card b1"><span class="mono pri">SYS-01</span><h3>Asesoría e integración de modelos de IA</h3><p>Selección e implementación práctica de LLMs, incluidos modelos locales privados, aplicados a tus flujos reales.</p><span class="tag mono">LLMs</span><span class="tag mono">IA privada</span></article>
+<article class="card b2"><span class="mono pri">SYS-02</span><h3>Datos cloud para IA</h3><p>Migración y orden en SharePoint, OneDrive y M365.</p><span class="tag mono">+200 GB</span></article>
+<article class="card b3"><span class="mono pri">SYS-03</span><h3>Ciberseguridad y redes</h3><p>Endurecimiento de sistemas y gobernanza de IA.</p><span class="tag mono">CCNA</span></article>
+<article class="card b4"><span class="mono pri">SYS-04</span><h3>Automatización operativa y SOPs con IA</h3><p>Flujos automatizados y procedimientos estandarizados que eliminan cuellos de botella.</p><span class="tag mono">n8n</span><span class="tag mono">APIs</span></article>
+</div></section>
+
+<section class="s" id="trayectoria"><span class="mono vio">Trayectoria</span><h2>De la infraestructura a la IA aplicada</h2>
+<div class="tl">
+<div><span class="mono n">01</span><h3>Sistemas e infraestructura</h3><p>Soporte, servidores y migraciones con resultados medibles.</p></div>
+<div><span class="mono n">02</span><h3>Redes y ciberseguridad</h3><p>Cisco CCNA 1–3 · Google Cybersecurity 2024.</p></div>
+<div><span class="mono n">03</span><h3>IA aplicada</h3><p>Integración responsable de modelos · FUNDAE 2025.</p></div>
+</div></section>
+
+<section class="s" id="ia"><span class="mono vio">Transparencia</span><h2>Cómo trabajo con IA</h2>
+<div class="ai2">
+<div class="card"><span class="mono vio">La IA hace</span><ul><li>Borradores, resúmenes y análisis preliminares.</li><li>Automatización de tareas repetitivas.</li></ul></div>
+<div class="card"><span class="mono pri">Yo hago</span><ul><li>Decisiones, revisión y validación de seguridad.</li><li>Responsabilidad final sobre cada entrega.</li></ul></div>
+</div></section>
+
+<section class="cta" id="contacto"><h2>¿Hablamos de tu infraestructura?</h2><p class="sub">Un diagnóstico técnico inicial para ver dónde la IA aporta valor real.</p><a class="btn p" href="#">Solicitar diagnóstico técnico</a></section>
+<footer><p><b class="mono">[IA]</b> Parte del contenido de este sitio se genera o se revisa con apoyo de IA y es validado por una persona.</p></footer>
+</div>
+<script>
+const b=document.getElementById('th'),r=document.documentElement;
+b.addEventListener('click',()=>{const l=r.dataset.theme==='light';r.dataset.theme=l?'':'light';b.textContent='Tema: '+(l?'oscuro':'claro')});
+</script></body></html>

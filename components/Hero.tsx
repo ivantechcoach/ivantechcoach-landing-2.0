@@ -191,7 +191,7 @@ const Hero: React.FC<HeroProps> = ({ lang, content }) => {
             </div>
 
             {/* Refero Display Headline (Warp / Raycast tight tracking) */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-[-0.035em] leading-[1.06] text-[var(--text)]">
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-[-0.045em] leading-[1.02] text-[var(--text)]">
               <span>{content.title.split(".")[0]}</span>
               <span className="text-[var(--primary)]">.</span>
             </h1>
@@ -253,10 +253,10 @@ const Hero: React.FC<HeroProps> = ({ lang, content }) => {
             <div className="pt-6 border-t border-[var(--border)] grid grid-cols-2 sm:grid-cols-4 gap-4">
               {metricsStrip.map((metric) => (
                 <div key={metric.label} className="space-y-1">
-                  <div className="font-mono text-lg sm:text-xl font-bold text-[var(--text)] tracking-tight">
+                  <div className="font-mono text-2xl sm:text-3xl font-bold text-[var(--text)] tracking-tight">
                     {metric.value}
                   </div>
-                  <div className="text-xs text-[var(--text-muted)] leading-snug">
+                  <div className="text-xs sm:text-sm text-[var(--text-muted)] leading-snug">
                     {metric.label}
                   </div>
                 </div>
