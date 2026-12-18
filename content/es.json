@@ -31,7 +31,7 @@
     ],
     "simulator": {
       "headerTitle": "CONSOLA DE ARQUITECTURA E INFERENCIA // DIAGNÓSTICO EN VIVO",
-      "statusBadge": "TELEMETRÍA ACTIVA · CERO HUMO",
+      "statusBadge": "SIMULACIÓN ILUSTRATIVA · ASISTIDA POR IA",
       "scenarioLabel": "Selecciona un desafío real de negocio:",
       "labels": {
         "problem": "DIAGNÓSTICO DE CAMPO",

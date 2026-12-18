@@ -175,7 +175,7 @@ const Hero: React.FC<HeroProps> = ({ lang, content }) => {
             {/* Telemetry Eyebrow Badge */}
             <div className="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] max-w-full">
               <span
-                className="w-2 h-2 rounded-full bg-[var(--primary)] animate-pulse flex-shrink-0"
+                className="w-2 h-2 rounded-full bg-[var(--primary)] animate-pulse motion-reduce:animate-none flex-shrink-0"
                 aria-hidden="true"
               />
               <span className="font-mono text-[11px] uppercase tracking-[0.07em] text-[var(--text-soft)] leading-snug">

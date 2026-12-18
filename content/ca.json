@@ -31,7 +31,7 @@
     ],
     "simulator": {
       "headerTitle": "CONSOLA D'ARQUITECTURA I INFERÈNCIA // DIAGNÒSTIC EN VIU",
-      "statusBadge": "TELEMETRIA ACTIVA · ZERO FUM",
+      "statusBadge": "SIMULACIÓ IL·LUSTRATIVA · ASSISTIDA PER IA",
       "scenarioLabel": "Selecciona un repte real de negoci:",
       "labels": {
         "problem": "DIAGNÒSTIC DE CAMP",
