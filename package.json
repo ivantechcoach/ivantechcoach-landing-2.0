@@ -18,11 +18,11 @@
     "qa": "pnpm run lint && pnpm run typecheck && pnpm run test && pnpm run build"
   },
   "dependencies": {
-    "lucide-react": "^0.344.0",
+    "lucide-react": "^0.544.0",
     "next": "16.4.6",
     "nodemailer": "^10.6.1",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@axe-core/react": "^4.14.0",
@@ -34,8 +34,8 @@
     "@types/jest-axe": "^3.5.9",
     "@types/negotiator": "^0.6.5",
     "@types/node": "^20.19.43",
-    "@types/react": "^18.3.31",
-    "@types/react-dom": "^18.3.7",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "autoprefixer": "^10.7.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "16.4.6",
