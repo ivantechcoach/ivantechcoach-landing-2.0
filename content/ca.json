@@ -3,24 +3,7 @@
     "home": "Inici",
     "about": "Sobre mi",
     "services": "Serveis",
-    "contact": "Contacte",
-    "commandHint": "Comandes i Diagnòstic IA"
-  },
-  "commandPalette": {
-    "placeholder": "Cercar servei d'IA, cas d'infraestructura o comanda...",
-    "empty": "No s'han trobat comandes coincidents.",
-    "groups": {
-      "aiScenarios": "Simulador d'Arquitectura i IA Aplicada",
-      "navigation": "Navegació Directa",
-      "preferences": "Preferències del Sistema"
-    },
-    "actions": {
-      "toggleTheme": "Alternar Tema (Obsidian Fosc / Dossier Pergamí)",
-      "toggleLang": "Canviar Idioma (ES · CA · EN)",
-      "goContact": "Programar Diagnòstic Tècnic i d'IA",
-      "goServices": "Explorar Matriu de Serveis IA + Sistemes",
-      "goAbout": "Veure Dossier de +20 Anys i Certificacions"
-    }
+    "contact": "Contacte"
   },
   "hero": {
     "badge": "SYS-CORE // +20 ANYS INFRAESTRUCTURA TI · CIBERSEGURETAT · IA APLICADA",

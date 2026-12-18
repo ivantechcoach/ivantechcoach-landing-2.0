@@ -3,24 +3,7 @@
     "home": "Home",
     "about": "About",
     "services": "Services",
-    "contact": "Contact",
-    "commandHint": "AI Commands & Diagnostics"
-  },
-  "commandPalette": {
-    "placeholder": "Search AI service, infrastructure case, or system command...",
-    "empty": "No matching commands found.",
-    "groups": {
-      "aiScenarios": "Applied AI & Architecture Simulator",
-      "navigation": "Direct Navigation",
-      "preferences": "System Preferences"
-    },
-    "actions": {
-      "toggleTheme": "Toggle Theme (Obsidian Dark / Parchment Dossier)",
-      "toggleLang": "Switch Language (ES · CA · EN)",
-      "goContact": "Schedule Technical & AI Diagnostic",
-      "goServices": "Explore AI + Systems Service Matrix",
-      "goAbout": "View 20+ Year Dossier & Certifications"
-    }
+    "contact": "Contact"
   },
   "hero": {
     "badge": "SYS-CORE // 20+ YEARS IT INFRASTRUCTURE · CYBERSECURITY · APPLIED AI",

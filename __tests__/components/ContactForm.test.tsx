@@ -59,6 +59,7 @@ describe('ContactForm Component', () => {
           name: 'Test User',
           email: 'test@example.com',
           message: 'This is a test message with enough characters',
+          website: '',
         }),
       })
     })
