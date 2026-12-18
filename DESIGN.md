@@ -31,7 +31,7 @@ Instead, authority is communicated through:
 | `--card-elevated` | `#1b1d22` | **Carbon Surface**: Nested UI wells, interactive tabs, code blocks, and keyboard key caps. |
 | `--text` | `#faf9f6` | **Warm Bone**: Primary headlines and high-emphasis text. Avoids the harsh clinical glare of `#ffffff` on black. |
 | `--text-soft` | `#a0a3ab` | **Ash Mid**: Everyday running body copy and descriptions. |
-| `--text-muted` | `#666970` | **Iron / Dim**: Telemetry labels, timestamps, coordinates, and inactive states. |
+| `--text-muted` | `#868a93` | **Iron / Dim**: Telemetry labels, timestamps, coordinates, and inactive states. |
 | `--border` | `rgba(255, 255, 255, 0.08)` | **Hairline Structure**: Default `1px` structural grid and card border. |
 | `--border-strong` | `rgba(255, 255, 255, 0.16)` | **Active Hairline**: Hover/focused card edge and active console border. |
 | `--primary` | `#10b981` | **Telemetry Emerald**: Surgical accent for active AI nodes, verified metrics, and system-online indicators. |
@@ -49,7 +49,7 @@ Instead, authority is communicated through:
 | `--card-elevated` | `#f7f5f0` | **Bone Well**: Inner tabs, code containers, and technical metadata strips. |
 | `--text` | `#181011` | **Ink Black**: Dominant typographic color for headlines and primary text. |
 | `--text-soft` | `#4a4546` | **Charcoal**: Body copy and long-form service descriptions. |
-| `--text-muted` | `#736d6e` | **Dim Field Note**: Monospace badges, coordinates, and captions. |
+| `--text-muted` | `#655f60` | **Dim Field Note**: Monospace badges, coordinates, and captions. |
 | `--border` | `#d8d4ce` | **Bone Hairline**: Crisp `1px` structural border separating dossier modules. |
 | `--border-strong` | `#181011` | **Ink Rule**: High-emphasis active border and structural header divider. |
 | `--primary` | `#047857` | **Deep Telemetry Green**: High-contrast technical status and metric indicator on light surfaces. |

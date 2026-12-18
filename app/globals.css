@@ -43,7 +43,7 @@
     /* Typography Hierarchy */
     --text: #faf9f6;
     --text-soft: #a0a3ab;
-    --text-muted: #666970;
+    --text-muted: #868a93;
 
     /* Structural Hairlines */
     --border: rgba(255, 255, 255, 0.08);
@@ -106,7 +106,7 @@
     /* Typography Hierarchy */
     --text: #181011;
     --text-soft: #4a4546;
-    --text-muted: #736d6e;
+    --text-muted: #655f60;
 
     /* Structural Hairlines */
     --border: #d8d4ce;
