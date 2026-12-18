@@ -29,9 +29,16 @@
         "label": "Optimización Hardware/IT"
       }
     ],
+    "aiWork": {
+      "title": "Cómo trabajo con IA",
+      "aiLabel": "IA",
+      "aiItems": ["Borradores, análisis y automatización", "Búsqueda en documentación del cliente (RAG privado)"],
+      "humanLabel": "Persona",
+      "humanItems": ["Diagnóstico, decisiones y seguridad", "Revisión final y responsabilidad"]
+    },
     "simulator": {
-      "headerTitle": "CONSOLA DE ARQUITECTURA E INFERENCIA // DIAGNÓSTICO EN VIVO",
-      "statusBadge": "TELEMETRÍA ACTIVA · CERO HUMO",
+      "headerTitle": "CONSOLA DE ARQUITECTURA E INFERENCIA",
+      "statusBadge": "SIMULACIÓN ILUSTRATIVA · ASISTIDA POR IA",
       "scenarioLabel": "Selecciona un desafío real de negocio:",
       "labels": {
         "problem": "DIAGNÓSTICO DE CAMPO",
@@ -346,6 +353,7 @@
     }
   },
   "footer": {
+    "aiNotice": "Transparencia IA: este sitio y sus contenidos se desarrollan con asistencia de IA (Claude Code) bajo supervisión y revisión humana de Iván.",
     "tagline": "Infraestructura TI, Ciberseguridad e IA Aplicada sin fricción.",
     "rights": "Ivan Tech Coach (Jaime Iván Rodríguez Morales). Todos los derechos reservados.",
     "madeBy": "Ingeniería y arquitectura por Ivan Tech Coach · Sistema visual basado en Refero Styles (DESIGN.md) y Context Engineering.",
@@ -355,5 +363,11 @@
       "linkedin": "https://www.linkedin.com/in/jivan-rodriguez-support",
       "github": "https://github.com/ivantechcoach"
     }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "No encontrada",
+    "description": "Esta ruta no existe o fue movida.",
+    "home": "Volver al inicio"
   }
 }

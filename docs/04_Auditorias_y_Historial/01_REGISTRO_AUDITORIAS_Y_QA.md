@@ -86,6 +86,9 @@ Auditoría y remediación de vulnerabilidades de la cadena de suministro npm, co
   - 41 dependencias sin uso retiradas (Radix, react-query, cmdk, recharts…); componentes `AntigravityLite`/`WarpHover` (canvas, sin referencias) eliminados; componentes estáticos pasan a Server Components.
   - JS de la home: 705 KB → 680 KB sin comprimir (≈211 KB gzip); el resto es runtime de React/Next.
   - `app/manifest.ts` añadido.
+- **Fase 3 (PR #5):** transparencia de IA visible: aviso en el footer (es/ca/en), panel «Cómo trabajo con IA» en el hero (variante C elegida entre 3 maquetas en `design-variants/`), simulador rotulado como «simulación ilustrativa · asistida por IA» (sin claims de «en vivo»), punto pulsante con `motion-reduce`, página 404 localizada con marca.
+- **Skills:** `ui-ux-pro-max` y `awesome-design-md` usadas solo como consulta; `taste-skill` descartada (conflicto con la transparencia); `emil-design-eng` sin activar (condiciones de auditoría pendientes). Su propuesta de estilo «Cyberpunk» se rechazó por contradecir `DESIGN.md`.
+- **Fase 4:** puerta de calidad final (lint, typecheck, 54 tests, build) y sincronización docs ↔ Obsidian.
 - **Pendiente (fuera del código):** redirección apex → www con 308 en Vercel (Domains). **Deuda:** React 18 deprecado en Next 16 (migrar a React 19).
 
 ---
@@ -94,7 +97,7 @@ Auditoría y remediación de vulnerabilidades de la cadena de suministro npm, co
 ```bash
 pnpm run lint       # ESLint (0 warnings)
 pnpm run typecheck  # TypeScript (tsc --noEmit)
-pnpm run test       # Jest + Testing Library + Jest-Axe (51 tests)
+pnpm run test       # Jest + Testing Library + Jest-Axe (54 tests)
 pnpm run build      # Compilación SSG de producción Next.js (/es, /ca, /en)
 pnpm run qa         # Ejecución completa de las 4 barreras de calidad
 ```

@@ -5,6 +5,7 @@ interface FooterProps {
     tagline: string
     rights: string
     madeBy: string
+    aiNotice: string
     social: {
       instagram: string
       youtube: string
@@ -53,6 +54,11 @@ export function Footer({ content }: FooterProps) {
             ))}
           </nav>
         </div>
+
+        <p className="py-4 font-mono text-[11px] text-[var(--text-soft)] border-b border-[var(--border)]">
+          <span className="text-[var(--primary)]" aria-hidden="true">[AI] </span>
+          {content.aiNotice}
+        </p>
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--text-muted)]">
           <p>© {currentYear} {content.rights}</p>

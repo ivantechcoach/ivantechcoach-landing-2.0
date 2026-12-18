@@ -29,9 +29,16 @@
         "label": "Optimització Maquinari/TI"
       }
     ],
+    "aiWork": {
+      "title": "Com treballo amb IA",
+      "aiLabel": "IA",
+      "aiItems": ["Esborranys, anàlisi i automatització", "Cerca en documentació del client (RAG privat)"],
+      "humanLabel": "Persona",
+      "humanItems": ["Diagnòstic, decisions i seguretat", "Revisió final i responsabilitat"]
+    },
     "simulator": {
-      "headerTitle": "CONSOLA D'ARQUITECTURA I INFERÈNCIA // DIAGNÒSTIC EN VIU",
-      "statusBadge": "TELEMETRIA ACTIVA · ZERO FUM",
+      "headerTitle": "CONSOLA D'ARQUITECTURA I INFERÈNCIA",
+      "statusBadge": "SIMULACIÓ IL·LUSTRATIVA · ASSISTIDA PER IA",
       "scenarioLabel": "Selecciona un repte real de negoci:",
       "labels": {
         "problem": "DIAGNÒSTIC DE CAMP",
@@ -346,6 +353,7 @@
     }
   },
   "footer": {
+    "aiNotice": "Transparència IA: aquest lloc i els seus continguts es desenvolupen amb assistència d'IA (Claude Code) sota supervisió i revisió humana de l'Iván.",
     "tagline": "Infraestructura TI, Ciberseguretat i IA Aplicada sense fricció.",
     "rights": "Ivan Tech Coach (Jaime Iván Rodríguez Morales). Tots els drets reservats.",
     "madeBy": "Enginyeria i arquitectura per Ivan Tech Coach · Sistema visual basat en Refero Styles (DESIGN.md) i Context Engineering.",
@@ -355,5 +363,11 @@
       "linkedin": "https://www.linkedin.com/in/jivan-rodriguez-support",
       "github": "https://github.com/ivantechcoach"
     }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "No trobada",
+    "description": "Aquesta ruta no existeix o s'ha mogut.",
+    "home": "Tornar a l'inici"
   }
 }

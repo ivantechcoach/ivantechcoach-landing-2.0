@@ -29,9 +29,16 @@
         "label": "Hardware/IT Optimization"
       }
     ],
+    "aiWork": {
+      "title": "How I work with AI",
+      "aiLabel": "AI",
+      "aiItems": ["Drafts, analysis and automation", "Search over client documentation (private RAG)"],
+      "humanLabel": "Human",
+      "humanItems": ["Diagnosis, decisions and security", "Final review and accountability"]
+    },
     "simulator": {
-      "headerTitle": "ARCHITECTURE & INFERENCE CONSOLE // LIVE DIAGNOSTIC",
-      "statusBadge": "ACTIVE TELEMETRY · ZERO SMOKE",
+      "headerTitle": "ARCHITECTURE & INFERENCE CONSOLE",
+      "statusBadge": "ILLUSTRATIVE SIMULATION · AI-ASSISTED",
       "scenarioLabel": "Select a real-world business challenge:",
       "labels": {
         "problem": "FIELD DIAGNOSTIC",
@@ -346,6 +353,7 @@
     }
   },
   "footer": {
+    "aiNotice": "AI transparency: this site and its content are built with AI assistance (Claude Code), under Iván's human supervision and review.",
     "tagline": "Frictionless IT Infrastructure, Cybersecurity & Applied AI.",
     "rights": "Ivan Tech Coach (Jaime Iván Rodríguez Morales). All rights reserved.",
     "madeBy": "Engineered by Ivan Tech Coach · Visual system powered by Refero Styles (DESIGN.md) & Context Engineering.",
@@ -355,5 +363,11 @@
       "linkedin": "https://www.linkedin.com/in/jivan-rodriguez-support",
       "github": "https://github.com/ivantechcoach"
     }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Not found",
+    "description": "This route does not exist or has moved.",
+    "home": "Back to home"
   }
 }

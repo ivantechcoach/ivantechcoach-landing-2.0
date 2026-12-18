@@ -34,6 +34,13 @@ interface HeroProps {
       value: string;
       label: string;
     }>;
+    aiWork?: {
+      title: string;
+      aiLabel: string;
+      aiItems: string[];
+      humanLabel: string;
+      humanItems: string[];
+    };
     simulator?: {
       headerTitle: string;
       statusBadge: string;
@@ -175,7 +182,7 @@ const Hero: React.FC<HeroProps> = ({ lang, content }) => {
             {/* Telemetry Eyebrow Badge */}
             <div className="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] max-w-full">
               <span
-                className="w-2 h-2 rounded-full bg-[var(--primary)] animate-pulse flex-shrink-0"
+                className="w-2 h-2 rounded-full bg-[var(--primary)] animate-pulse motion-reduce:animate-none flex-shrink-0"
                 aria-hidden="true"
               />
               <span className="font-mono text-[11px] uppercase tracking-[0.07em] text-[var(--text-soft)] leading-snug">
@@ -211,6 +218,36 @@ const Hero: React.FC<HeroProps> = ({ lang, content }) => {
                 {content.ctaSecondary}
               </Link>
             </div>
+
+            {content.aiWork && (
+              <div className="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 max-w-xl">
+                <h2 className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--primary)]">
+                  {content.aiWork.title}
+                </h2>
+                <div className="mt-3 grid sm:grid-cols-2 gap-4 text-sm text-[var(--text-soft)]">
+                  <div>
+                    <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--accent-violet)]">
+                      {content.aiWork.aiLabel}
+                    </p>
+                    <ul className="mt-1 list-disc pl-4 space-y-1">
+                      {content.aiWork.aiItems.map((i) => (
+                        <li key={i}>{i}</li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div>
+                    <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--primary)]">
+                      {content.aiWork.humanLabel}
+                    </p>
+                    <ul className="mt-1 list-disc pl-4 space-y-1">
+                      {content.aiWork.humanItems.map((i) => (
+                        <li key={i}>{i}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            )}
 
             {/* Verified Career Metrics Strip */}
             <div className="pt-6 border-t border-[var(--border)] grid grid-cols-2 sm:grid-cols-4 gap-4">
