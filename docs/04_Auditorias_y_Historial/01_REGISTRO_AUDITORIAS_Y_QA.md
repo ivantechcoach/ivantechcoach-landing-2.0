@@ -89,7 +89,17 @@ Auditoría y remediación de vulnerabilidades de la cadena de suministro npm, co
 - **Fase 3 (PR #5):** transparencia de IA visible: aviso en el footer (es/ca/en), panel «Cómo trabajo con IA» en el hero (variante C elegida entre 3 maquetas en `design-variants/`), simulador rotulado como «simulación ilustrativa · asistida por IA» (sin claims de «en vivo»), punto pulsante con `motion-reduce`, página 404 localizada con marca.
 - **Skills:** `ui-ux-pro-max` y `awesome-design-md` usadas solo como consulta; `taste-skill` descartada (conflicto con la transparencia); `emil-design-eng` sin activar (condiciones de auditoría pendientes). Su propuesta de estilo «Cyberpunk» se rechazó por contradecir `DESIGN.md`.
 - **Fase 4:** puerta de calidad final (lint, typecheck, 54 tests, build) y sincronización docs ↔ Obsidian.
-- **Pendiente (fuera del código):** redirección apex → www con 308 en Vercel (Domains). **Deuda:** React 18 deprecado en Next 16 (migrar a React 19).
+- **Pendiente (resuelto en el cierre, ver abajo):** redirección apex → www con 308 en Vercel (Domains). **Deuda:** React 18 deprecado en Next 16 (migrar a React 19).
+
+---
+
+## Auditoría 2026-12-18 — Cierre: React 19, 308, accesibilidad y rediseño visual
+
+- **React 19 (PR #6, mergeado):** react/react-dom/types ^19 y `lucide-react` fijado en `^0.544.0` (la 1.x elimina los iconos de marca del footer). Deuda de React 18 saldada.
+- **Redirección apex → www:** `ivantechcoach.com` responde `308 Permanent Redirect` (antes 307), configurada en Vercel Domains.
+- **Mediciones en producción:** Lighthouse accesibilidad 96, buenas prácticas 100, SEO 100. Rendimiento sin nota (Lighthouse falla con `NO_NAVSTART` en este equipo); medidas directas: TTFB 230 ms, FCP/LCP 1,28 s, CLS 0, 245 KB, consola sin errores.
+- **Accesibilidad (PR #7, mergeado):** único fallo `color-contrast` por `--text-muted`. Oscuro `#666970` → `#868a93`; claro `#736d6e` → `#655f60` (≥ 4,5:1). Tras el despliegue: accesibilidad **100** (4 mediciones).
+- **Rediseño visual (PR #8):** título del hero hasta 72 px y métricas verificadas más grandes; servicios con tarjetas de doble ancho (1, 4 y 6) en pantallas grandes; nueva sección **Trayectoria** (es/ca/en, solo cifras y certificaciones verificadas; textos pendientes de validar por el titular). Vista previa estática en `design-variants/redesign-preview.html`. Pendiente: foto profesional real. Tests: 57.
 
 ---
 
@@ -97,7 +107,7 @@ Auditoría y remediación de vulnerabilidades de la cadena de suministro npm, co
 ```bash
 pnpm run lint       # ESLint (0 warnings)
 pnpm run typecheck  # TypeScript (tsc --noEmit)
-pnpm run test       # Jest + Testing Library + Jest-Axe (54 tests)
+pnpm run test       # Jest + Testing Library + Jest-Axe (57 tests)
 pnpm run build      # Compilación SSG de producción Next.js (/es, /ca, /en)
 pnpm run qa         # Ejecución completa de las 4 barreras de calidad
 ```
