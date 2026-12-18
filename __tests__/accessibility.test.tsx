@@ -18,6 +18,7 @@ const mockFooterContent = {
   tagline: 'Tecnología sin fricción.',
   rights: 'Ivan Tech Coach. Todos los derechos reservados.',
   madeBy: 'Diseñado y desarrollado por Ivan',
+  aiNotice: 'Transparencia IA',
   social: {
     instagram: 'https://instagram.com',
     youtube: 'https://youtube.com',

@@ -346,6 +346,7 @@
     }
   },
   "footer": {
+    "aiNotice": "AI transparency: this site and its content are built with AI assistance (Claude Code), under Iván's human supervision and review.",
     "tagline": "Frictionless IT Infrastructure, Cybersecurity & Applied AI.",
     "rights": "Ivan Tech Coach (Jaime Iván Rodríguez Morales). All rights reserved.",
     "madeBy": "Engineered by Ivan Tech Coach · Visual system powered by Refero Styles (DESIGN.md) & Context Engineering.",
@@ -355,5 +356,11 @@
       "linkedin": "https://www.linkedin.com/in/jivan-rodriguez-support",
       "github": "https://github.com/ivantechcoach"
     }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Not found",
+    "description": "This route does not exist or has moved.",
+    "home": "Back to home"
   }
 }

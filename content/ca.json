@@ -346,6 +346,7 @@
     }
   },
   "footer": {
+    "aiNotice": "Transparència IA: aquest lloc i els seus continguts es desenvolupen amb assistència d'IA (Claude Code) sota supervisió i revisió humana de l'Iván.",
     "tagline": "Infraestructura TI, Ciberseguretat i IA Aplicada sense fricció.",
     "rights": "Ivan Tech Coach (Jaime Iván Rodríguez Morales). Tots els drets reservats.",
     "madeBy": "Enginyeria i arquitectura per Ivan Tech Coach · Sistema visual basat en Refero Styles (DESIGN.md) i Context Engineering.",
@@ -355,5 +356,11 @@
       "linkedin": "https://www.linkedin.com/in/jivan-rodriguez-support",
       "github": "https://github.com/ivantechcoach"
     }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "No trobada",
+    "description": "Aquesta ruta no existeix o s'ha mogut.",
+    "home": "Tornar a l'inici"
   }
 }
