@@ -77,6 +77,19 @@ Auditoría y remediación de vulnerabilidades de la cadena de suministro npm, co
 
 ---
 
+## Auditoría 2026-12-18 — Fases 1 y 2 (hardening, rendimiento y SEO)
+
+- **Fase 1 (PR #3, mergeado):** paleta ⌘K eliminada, CSP y cabeceras de seguridad, rate limit + honeypot en `/api/contact`, CI a Node 22, `pnpm audit` limpio.
+- **Fase 2 (rama `perf/seo-fase-2`):**
+  - `<html lang>` correcto por idioma (es/ca/en) en el HTML servido; `app/[lang]/layout.tsx` es ahora el layout raíz. Se eliminan `app/layout.tsx`, `app/page.tsx` (redirección ya cubierta por `proxy.ts`) y `LangUpdater`.
+  - `middleware.ts` → `proxy.ts` (convención Next 16).
+  - 41 dependencias sin uso retiradas (Radix, react-query, cmdk, recharts…); componentes `AntigravityLite`/`WarpHover` (canvas, sin referencias) eliminados; componentes estáticos pasan a Server Components.
+  - JS de la home: 705 KB → 680 KB sin comprimir (≈211 KB gzip); el resto es runtime de React/Next.
+  - `app/manifest.ts` añadido.
+- **Pendiente (fuera del código):** redirección apex → www con 308 en Vercel (Domains). **Deuda:** React 18 deprecado en Next 16 (migrar a React 19).
+
+---
+
 ## Comandos Estándar de Verificación (`pnpm`)
 ```bash
 pnpm run lint       # ESLint (0 warnings)

@@ -5,7 +5,7 @@ jest.mock('next/server', () => ({
   },
 }))
 
-import { getLocaleFromHeaders } from '@/middleware'
+import { getLocaleFromHeaders } from '@/proxy'
 import type { NextRequest } from 'next/server'
 
 // Mock NextRequest para testing
