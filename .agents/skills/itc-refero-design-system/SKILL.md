@@ -14,7 +14,7 @@ Every component must support both themes seamlessly using CSS custom properties:
 - **Dark Mode (Default: `.theme-dark`) — *Obsidian Command Center* (Warp / Raycast)**:
   - Canvas: `--bg: #040506`, `--bg-2: #0d0f12`
   - Surfaces: `--card: #121418`, `--card-elevated: #1b1d22`
-  - Typography: `--text: #faf9f6` (Warm Bone), `--text-soft: #a0a3ab`, `--text-muted: #666970`
+  - Typography: `--text: #faf9f6` (Warm Bone), `--text-soft: #a0a3ab`, `--text-muted: #868a93`
   - Borders: `--border: rgba(255, 255, 255, 0.08)`, `--border-strong: rgba(255, 255, 255, 0.16)`
   - Accents: `--primary: #10b981` (Telemetry Emerald), `--accent-violet: #cbb0f7` (Phosphor Violet)
   - Primary Action CTA: `--cta-bg: #faf9f6`, `--cta-text: #040506`
@@ -22,7 +22,7 @@ Every component must support both themes seamlessly using CSS custom properties:
 - **Light Mode (`.theme-light`) — *Engineering Dossier on Warm Parchment* (Pravah / Anthropic)**:
   - Canvas: `--bg: #f3f1ed`, `--bg-2: #e9e5de`
   - Surfaces: `--card: #ffffff`, `--card-elevated: #f7f5f0`
-  - Typography: `--text: #181011` (Ink Black), `--text-soft: #4a4546`, `--text-muted: #736d6e`
+  - Typography: `--text: #181011` (Ink Black), `--text-soft: #4a4546`, `--text-muted: #655f60`
   - Borders: `--border: #d8d4ce`, `--border-strong: #181011`
   - Accents: `--primary: #047857`, `--accent-violet: #5b21b6`
   - Primary Action CTA: `--cta-bg: #181011`, `--cta-text: #faf9f6`
