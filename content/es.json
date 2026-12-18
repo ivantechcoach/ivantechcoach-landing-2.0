@@ -29,6 +29,13 @@
         "label": "Optimización Hardware/IT"
       }
     ],
+    "aiWork": {
+      "title": "Cómo trabajo con IA",
+      "aiLabel": "IA",
+      "aiItems": ["Borradores, análisis y automatización", "Búsqueda en documentación del cliente (RAG privado)"],
+      "humanLabel": "Persona",
+      "humanItems": ["Diagnóstico, decisiones y seguridad", "Revisión final y responsabilidad"]
+    },
     "simulator": {
       "headerTitle": "CONSOLA DE ARQUITECTURA E INFERENCIA",
       "statusBadge": "SIMULACIÓN ILUSTRATIVA · ASISTIDA POR IA",

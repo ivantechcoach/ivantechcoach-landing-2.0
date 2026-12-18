@@ -29,6 +29,13 @@
         "label": "Hardware/IT Optimization"
       }
     ],
+    "aiWork": {
+      "title": "How I work with AI",
+      "aiLabel": "AI",
+      "aiItems": ["Drafts, analysis and automation", "Search over client documentation (private RAG)"],
+      "humanLabel": "Human",
+      "humanItems": ["Diagnosis, decisions and security", "Final review and accountability"]
+    },
     "simulator": {
       "headerTitle": "ARCHITECTURE & INFERENCE CONSOLE",
       "statusBadge": "ILLUSTRATIVE SIMULATION · AI-ASSISTED",
