@@ -30,7 +30,7 @@
       }
     ],
     "simulator": {
-      "headerTitle": "ARCHITECTURE & INFERENCE CONSOLE // LIVE DIAGNOSTIC",
+      "headerTitle": "ARCHITECTURE & INFERENCE CONSOLE",
       "statusBadge": "ILLUSTRATIVE SIMULATION · AI-ASSISTED",
       "scenarioLabel": "Select a real-world business challenge:",
       "labels": {

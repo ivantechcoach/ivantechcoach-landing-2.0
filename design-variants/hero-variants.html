@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ivan Tech Coach — Variantes de hero (Fase 3)</title>
+<style>
+:root{--bg:#040506;--bg2:#0d0f12;--card:#121418;--el:#1b1d22;--text:#faf9f6;--soft:#a0a3ab;--muted:#666970;--bd:rgba(255,255,255,.08);--bds:rgba(255,255,255,.16);--pri:#10b981;--vio:#cbb0f7;--cta:#faf9f6;--ctat:#040506}
+[data-theme=light]{--bg:#f3f1ed;--bg2:#e9e5de;--card:#fff;--el:#f7f5f0;--text:#181011;--soft:#4a4546;--muted:#736d6e;--bd:#d8d4ce;--bds:#181011;--pri:#047857;--vio:#5b21b6;--cta:#181011;--ctat:#faf9f6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif}
+.mono{font-family:ui-monospace,"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 24px;background:var(--bg2);border-bottom:1px solid var(--bd)}
+.bar button{font:inherit;font-size:14px;padding:6px 14px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--text);cursor:pointer;transition:border-color .15s}
+.bar button:hover,.bar button[aria-pressed=true]{border-color:var(--pri)}
+.sp{flex:1}.wrap{max-width:1200px;margin:0 auto;padding:64px 24px}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.05;letter-spacing:-.035em;font-weight:650;margin:16px 0}
+.sub{color:var(--soft);max-width:65ch}.pri{color:var(--pri)}.vio{color:var(--vio)}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-size:14px;font-weight:500;text-decoration:none;margin:8px 8px 0 0;border:1px solid var(--bds)}
+.btn.p{background:var(--cta);color:var(--ctat);border-color:var(--cta)}.btn.s{color:var(--text)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px}
+.ai{display:inline-flex;gap:8px;align-items:center;padding:6px 12px;border:1px solid var(--bd);border-radius:999px;background:var(--card)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--pri)}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--bd);border:1px solid var(--bd);border-radius:12px;overflow:hidden;margin-top:40px}
+.kpi div{background:var(--card);padding:16px}.kpi b{display:block;font-size:24px;letter-spacing:-.02em}
+.v{display:none}.v.on{display:block}.note{border-left:2px solid var(--vio);padding:8px 14px;margin:0 0 32px;color:var(--soft);font-size:14px}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+.term{padding:0;overflow:hidden}.term .hd{display:flex;justify-content:space-between;gap:8px;padding:10px 14px;border-bottom:1px solid var(--bd);color:var(--muted)}
+.term pre{margin:0;padding:16px;white-space:pre-wrap;color:var(--soft);font:13px/1.7 ui-monospace,monospace;background:var(--el)}
+.ed{border-top:1px solid var(--bds);border-bottom:1px solid var(--bds);padding:32px 0;display:grid;grid-template-columns:200px 1fr;gap:32px}@media(max-width:860px){.ed{grid-template-columns:1fr}}
+.tabs{display:flex;gap:6px;margin:16px 0 0;flex-wrap:wrap}
+@media(prefers-reduced-motion:no-preference){.dot{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.35}}}
+:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+</style></head><body>
+<div class="bar" role="toolbar" aria-label="Controles de vista previa">
+<span class="mono">Fase 3 · variantes de hero</span><span class="sp"></span>
+<button data-v="a" aria-pressed="true">A · Consola técnica</button>
+<button data-v="b" aria-pressed="false">B · Dossier editorial</button>
+<button data-v="c" aria-pressed="false">C · Mixta</button>
+<button id="th" aria-label="Cambiar tema">Tema: oscuro</button></div>
+
+<!-- A -->
+<section class="v on" id="a"><div class="wrap">
+<p class="note">A — Consola técnica (Obsidian Command Center). La IA es protagonista: consola con registro del proceso y etiqueta «asistido por IA» fija. Mayor impacto técnico, algo más densa.</p>
+<div class="grid2"><div>
+<span class="ai mono"><span class="dot"></span> Contenido asistido por IA · revisado por humano</span>
+<h1>Tecnología e IA <span class="pri">sin fricción.</span></h1>
+<p class="sub">Integro modelos de IA sobre infraestructuras TI reales, seguras y ordenadas. Más de 20 años diagnosticando sistemas, redes y seguridad.</p>
+<a class="btn p" href="#">Solicitar diagnóstico técnico</a><a class="btn s" href="#">Explorar servicios</a></div>
+<div class="card term"><div class="hd mono"><span>diagnostico.ia // simulación ilustrativa</span><span class="vio">IA</span></div>
+<pre>$ analizar --cliente "pyme-ejemplo"
+[ia]    inventario de datos .... 200 GB
+[ia]    propuesta: RAG privado + permisos por rol
+[humano] revisión Iván ......... OK
+[humano] validación seguridad .. OK
+resultado: plan de adopción listo</pre></div></div>
+<div class="kpi mono"><div><b>20+</b>Años</div><div><b>95%</b>FCR</div><div><b>+200 GB</b>Migración</div><div><b>-30%</b>Coste HW</div></div>
+</div></section>
+
+<!-- B -->
+<section class="v" id="b"><div class="wrap">
+<p class="note">B — Dossier editorial (Parchment). Sobrio y legible, enfocado en confianza y métricas verificadas. La IA se declara en una «nota de método». Menos «wow», más credibilidad para dirección.</p>
+<span class="mono" style="color:var(--muted)">Dossier 2026 · Sistemas · Ciberseguridad · IA aplicada</span>
+<h1 style="max-width:14ch">Tecnología e IA sin fricción.</h1>
+<p class="sub">Integro modelos de IA sobre infraestructuras TI reales, seguras y ordenadas, con retorno medible.</p>
+<a class="btn p" href="#">Solicitar diagnóstico técnico</a><a class="btn s" href="#">Ver servicios</a>
+<div class="ed" style="margin-top:48px"><div class="mono pri">Nota de método</div>
+<p style="margin:0;color:var(--soft)">Este sitio y parte de sus textos se elaboran con asistencia de IA (Claude Code). Cada contenido y cada cifra es revisado y firmado por Jaime Iván Rodríguez Morales.</p></div>
+<div class="kpi mono"><div><b>20+</b>Años</div><div><b>95%</b>FCR</div><div><b>+200 GB</b>Migración</div><div><b>-25%</b>Caídas</div></div>
+</div></section>
+
+<!-- C -->
+<section class="v" id="c"><div class="wrap">
+<p class="note">C — Mixta (recomendada). Titular y métricas sobrios como en B, más un panel compacto «Cómo trabajo con IA» (qué hace la IA / qué hace una persona). Transparencia visible sin ruido.</p>
+<div class="grid2"><div>
+<span class="ai mono"><span class="dot"></span> IA + criterio humano</span>
+<h1>Tecnología e IA sin fricción.</h1>
+<p class="sub">Integro modelos de IA sobre infraestructuras TI reales y seguras, con más de 20 años de experiencia verificable.</p>
+<a class="btn p" href="#">Solicitar diagnóstico técnico</a><a class="btn s" href="#">Ver servicios</a></div>
+<div class="card" style="padding:20px"><div class="mono pri">Cómo trabajo con IA</div>
+<div class="tabs"><span class="mono vio">IA</span></div>
+<ul style="margin:8px 0 16px;padding-left:18px;color:var(--soft)"><li>Borradores, análisis y automatización</li><li>Búsqueda en documentación del cliente (RAG privado)</li></ul>
+<div class="mono pri">Persona</div>
+<ul style="margin:8px 0 0;padding-left:18px;color:var(--soft)"><li>Diagnóstico, decisiones y seguridad</li><li>Revisión final y responsabilidad</li></ul></div></div>
+<div class="kpi mono"><div><b>20+</b>Años</div><div><b>95%</b>FCR</div><div><b>+200 GB</b>Migración</div><div><b>-30%</b>Coste HW</div></div>
+</div></section>
+<script>
+const vs=[...document.querySelectorAll('.v')],bs=[...document.querySelectorAll('[data-v]')];
+bs.forEach(b=>b.onclick=()=>{vs.forEach(v=>v.classList.toggle('on',v.id===b.dataset.v));bs.forEach(x=>x.setAttribute('aria-pressed',x===b))});
+const t=document.getElementById('th');t.onclick=()=>{const l=document.documentElement.dataset.theme!=='light';document.documentElement.dataset.theme=l?'light':'dark';t.textContent='Tema: '+(l?'claro':'oscuro')};
+</script></body></html>
