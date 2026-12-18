@@ -69,7 +69,7 @@ export default function Services({ content }: ServicesProps) {
             return (
               <article
                 key={service.title}
-                className="blueprint-card p-6 sm:p-7 flex flex-col justify-between group"
+                className={`blueprint-card p-6 sm:p-7 flex flex-col justify-between group ${[0, 3, 5].includes(index) ? "lg:col-span-2" : ""}`}
               >
                 <div>
                   {/* Top Bar: Module Code + Icon */}

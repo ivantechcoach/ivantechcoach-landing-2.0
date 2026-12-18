@@ -302,6 +302,15 @@
       }
     ]
   },
+  "trajectory": {
+    "eyebrow": "TRACK RECORD // FROM INFRASTRUCTURE TO AI",
+    "title": "From infrastructure to applied AI",
+    "steps": [
+      { "code": "01", "title": "Systems & infrastructure", "description": "Support, servers and migrations with measurable results: 95% first-contact resolution and -30% hardware cost." },
+      { "code": "02", "title": "Networks & cybersecurity", "description": "Network segmentation and system hardening. Cisco CCNA 1–3 and Google Cybersecurity 2024." },
+      { "code": "03", "title": "Applied AI", "description": "Responsible integration of AI models on tidy, secure infrastructure. FUNDAE 2025." }
+    ]
+  },
   "faq": {
     "title": "Frequently Asked Questions",
     "subtitle": "Direct, zero-smoke answers on how I integrate AI, infrastructure, and security",

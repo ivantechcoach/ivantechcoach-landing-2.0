@@ -302,6 +302,15 @@
       }
     ]
   },
+  "trajectory": {
+    "eyebrow": "TRAJECTÒRIA // DE LA INFRAESTRUCTURA A LA IA",
+    "title": "De la infraestructura a la IA aplicada",
+    "steps": [
+      { "code": "01", "title": "Sistemes i infraestructura", "description": "Suport, servidors i migracions amb resultats mesurables: 95% de resolució al primer contacte i -30% de cost de maquinari." },
+      { "code": "02", "title": "Xarxes i ciberseguretat", "description": "Segmentació de xarxes i enduriment de sistemes. Cisco CCNA 1–3 i Google Cybersecurity 2024." },
+      { "code": "03", "title": "IA aplicada", "description": "Integració responsable de models d'IA sobre infraestructura ordenada i segura. FUNDAE 2025." }
+    ]
+  },
   "faq": {
     "title": "Preguntes Freqüents",
     "subtitle": "Respostes directes i sense fum sobre com integro IA, infraestructura i seguretat",
