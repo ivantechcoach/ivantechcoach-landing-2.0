@@ -1,5 +1,3 @@
-'use client'
-
 import { Instagram, Youtube, Linkedin, Github } from 'lucide-react'
 
 interface FooterProps {

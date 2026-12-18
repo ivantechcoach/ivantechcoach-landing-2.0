@@ -1,5 +1,3 @@
-'use client'
-
 import Image from 'next/image'
 import Link from 'next/link'
 import { Award, CheckCircle2, ArrowRight } from 'lucide-react'
