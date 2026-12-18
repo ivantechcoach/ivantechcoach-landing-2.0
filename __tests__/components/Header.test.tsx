@@ -26,9 +26,9 @@ describe('Header Component', () => {
     expect(nav).toBeInTheDocument()
   })
 
-  it('should render the ⌘K AI Command Palette trigger button', () => {
+  it('should not render a command palette trigger', () => {
     render(<Header lang="es" content={mockContent} />)
-    expect(screen.getByText('⌘K')).toBeInTheDocument()
+    expect(screen.queryByText('⌘K')).not.toBeInTheDocument()
   })
 
   it('should render the trilingual selector (ES, CA, EN) with active language pressed', () => {

@@ -27,6 +27,7 @@ export default function ContactForm({ content, lang }: ContactFormProps) {
     email: '',
     message: '',
   })
+  const [website, setWebsite] = useState('') // honeypot anti-bot
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle')
   const [errors, setErrors] = useState<{ name?: string; email?: string; message?: string }>({})
   const [errorMessage, setErrorMessage] = useState<string>('')
@@ -112,6 +113,7 @@ export default function ContactForm({ content, lang }: ContactFormProps) {
         name: formData.name.trim().substring(0, 100),
         email: formData.email.trim().toLowerCase().substring(0, 255),
         message: formData.message.trim().substring(0, 2000),
+        website,
       }
 
       const response = await fetch('/api/contact', {
@@ -225,6 +227,10 @@ export default function ContactForm({ content, lang }: ContactFormProps) {
               className="p-6 sm:p-8 md:p-10"
               noValidate
             >
+              <div className="absolute -left-[9999px] h-0 w-0 overflow-hidden" aria-hidden="true">
+                <label htmlFor="website">Website</label>
+                <input id="website" name="website" type="text" tabIndex={-1} autoComplete="off" value={website} onChange={(e) => setWebsite(e.target.value)} />
+              </div>
               <div className="space-y-6">
                 <div>
                   <div className="flex items-center justify-between mb-2">

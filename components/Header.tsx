@@ -10,13 +10,6 @@ import {
   Globe,
   Sun,
   Moon,
-  Terminal,
-  Search,
-  Cpu,
-  ShieldCheck,
-  Database,
-  Workflow,
-  ArrowUpRight,
 } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import InstrumentFrame from "@/components/InstrumentFrame";
@@ -30,23 +23,6 @@ interface HeaderProps {
       about: string;
       services: string;
       contact: string;
-      commandHint?: string;
-    };
-    commandPalette?: {
-      placeholder: string;
-      empty: string;
-      groups: {
-        aiScenarios: string;
-        navigation: string;
-        preferences: string;
-      };
-      actions: {
-        toggleTheme: string;
-        toggleLang: string;
-        goContact: string;
-        goServices: string;
-        goAbout: string;
-      };
     };
   };
 }
@@ -71,8 +47,6 @@ const Header: React.FC<HeaderProps> = ({ lang: langProp, content }) => {
 
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [commandOpen, setCommandOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState("");
   const [theme, setTheme] = useState<ThemeMode>("dark");
   const [mounted, setMounted] = useState(false);
 
@@ -103,8 +77,8 @@ const Header: React.FC<HeaderProps> = ({ lang: langProp, content }) => {
   }, []);
 
   useEffect(() => {
-    document.body.style.overflow = mobileOpen || commandOpen ? "hidden" : "";
-  }, [mobileOpen, commandOpen]);
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+  }, [mobileOpen]);
 
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- standard post-hydration mounted guard
@@ -119,20 +93,6 @@ const Header: React.FC<HeaderProps> = ({ lang: langProp, content }) => {
       sessionStorage.removeItem("itc-keep-menu");
     }
   }, []);
-
-  // Keyboard shortcut ⌘K / Ctrl+K & Escape
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
-        e.preventDefault();
-        setCommandOpen((prev) => !prev);
-      } else if (e.key === "Escape" && commandOpen) {
-        setCommandOpen(false);
-      }
-    };
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [commandOpen]);
 
   const applyTheme = (mode: ThemeMode) => {
     const root = document.documentElement;
@@ -176,188 +136,6 @@ const Header: React.FC<HeaderProps> = ({ lang: langProp, content }) => {
     switchToLang(nextLang);
   }, [lang, switchToLang]);
 
-  const triggerSimulatorScenario = (scenarioId: string) => {
-    setCommandOpen(false);
-    const heroEl = document.getElementById("hero-simulator");
-    if (heroEl) {
-      heroEl.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
-    window.dispatchEvent(
-      new CustomEvent("itc:select-scenario", { detail: { id: scenarioId } })
-    );
-  };
-
-  const cp = content.commandPalette || {
-    placeholder:
-      lang === "en"
-        ? "Search AI service, infrastructure case, or command..."
-        : lang === "ca"
-          ? "Cercar servei d'IA, cas d'infraestructura o comanda..."
-          : "Buscar servicio de IA, caso de infraestructura o comando...",
-    empty:
-      lang === "en"
-        ? "No matching commands found."
-        : lang === "ca"
-          ? "No s'han trobat comandes coincidents."
-          : "No se encontraron comandos coincidentes.",
-    groups: {
-      aiScenarios:
-        lang === "en"
-          ? "Applied AI & Architecture Simulator"
-          : lang === "ca"
-            ? "Simulador d'Arquitectura i IA Aplicada"
-            : "Simulador de Arquitectura e IA Aplicada",
-      navigation:
-        lang === "en"
-          ? "Direct Navigation"
-          : lang === "ca"
-            ? "Navegació Directa"
-            : "Navegación Directa",
-      preferences:
-        lang === "en"
-          ? "System Preferences"
-          : lang === "ca"
-            ? "Preferències del Sistema"
-            : "Preferencias del Sistema",
-    },
-    actions: {
-      toggleTheme:
-        lang === "en"
-          ? "Toggle Theme (Obsidian Dark / Parchment Dossier)"
-          : lang === "ca"
-            ? "Alternar Tema (Obsidian Fosc / Dossier Pergamí)"
-            : "Alternar Tema (Obsidian Oscuro / Dossier Pergamino)",
-      toggleLang:
-        lang === "en"
-          ? "Switch Language (ES · CA · EN)"
-          : lang === "ca"
-            ? "Canviar Idioma (ES · CA · EN)"
-            : "Cambiar Idioma (ES · CA · EN)",
-      goContact:
-        lang === "en"
-          ? "Schedule Technical & AI Diagnostic"
-          : lang === "ca"
-            ? "Programar Diagnòstic Tècnic i d'IA"
-            : "Agendar Diagnóstico Técnico e IA",
-      goServices:
-        lang === "en"
-          ? "Explore AI + Systems Service Matrix"
-          : lang === "ca"
-            ? "Explorar Matriu de Serveis IA + Sistemes"
-            : "Explorar Matriz de Servicios IA + Sistemas",
-      goAbout:
-        lang === "en"
-          ? "View 20+ Year Dossier & Certifications"
-          : lang === "ca"
-            ? "Veure Dossier de +20 Anys i Certificacions"
-            : "Ver Dossier de +20 Años y Certificaciones",
-    },
-  };
-
-  const commandItems = [
-    {
-      id: "mod-01",
-      group: cp.groups.aiScenarios,
-      label:
-        lang === "en"
-          ? "[MOD-01] Cloud Data Restructuring & Private AI (SharePoint / RAG)"
-          : lang === "ca"
-            ? "[MOD-01] Dades Cloud & IA Privada (SharePoint / M365 / RAG)"
-            : "[MOD-01] Datos Cloud & IA Privada (SharePoint / M365 / RAG)",
-      icon: Database,
-      action: () => triggerSimulatorScenario("cloud-rag"),
-    },
-    {
-      id: "mod-02",
-      group: cp.groups.aiScenarios,
-      label:
-        lang === "en"
-          ? "[MOD-02] Cybersecurity, Network Hardening & AI Governance"
-          : lang === "ca"
-            ? "[MOD-02] Ciberseguretat, Xarxes CCNA i Governança per a IA"
-            : "[MOD-02] Ciberseguridad, Redes CCNA y Gobernanza para IA",
-      icon: ShieldCheck,
-      action: () => triggerSimulatorScenario("sec-governance"),
-    },
-    {
-      id: "mod-03",
-      group: cp.groups.aiScenarios,
-      label:
-        lang === "en"
-          ? "[MOD-03] AI-Ready Hardware & GPU Sizing vs. Cloud APIs"
-          : lang === "ca"
-            ? "[MOD-03] Dimensionament Maquinari AI-Ready i GPUs vs. Cloud"
-            : "[MOD-03] Dimensionamiento Hardware AI-Ready y GPUs vs. Cloud",
-      icon: Cpu,
-      action: () => triggerSimulatorScenario("hardware-llm"),
-    },
-    {
-      id: "mod-04",
-      group: cp.groups.aiScenarios,
-      label:
-        lang === "en"
-          ? "[MOD-04] Operational Workflow Automation & AI-Assisted SOPs"
-          : lang === "ca"
-            ? "[MOD-04] Automatització Operativa (n8n) i SOPs amb IA"
-            : "[MOD-04] Automatización Operativa (n8n) y SOPs con IA",
-      icon: Workflow,
-      action: () => triggerSimulatorScenario("ops-automation"),
-    },
-    {
-      id: "nav-services",
-      group: cp.groups.navigation,
-      label: cp.actions.goServices,
-      icon: ArrowUpRight,
-      action: () => {
-        setCommandOpen(false);
-        router.push(`/${lang}/services`);
-      },
-    },
-    {
-      id: "nav-about",
-      group: cp.groups.navigation,
-      label: cp.actions.goAbout,
-      icon: ArrowUpRight,
-      action: () => {
-        setCommandOpen(false);
-        router.push(`/${lang}/about`);
-      },
-    },
-    {
-      id: "nav-contact",
-      group: cp.groups.navigation,
-      label: cp.actions.goContact,
-      icon: ArrowUpRight,
-      action: () => {
-        setCommandOpen(false);
-        router.push(`/${lang}/contact`);
-      },
-    },
-    {
-      id: "pref-theme",
-      group: cp.groups.preferences,
-      label: cp.actions.toggleTheme,
-      icon: theme === "dark" ? Sun : Moon,
-      action: () => {
-        toggleTheme();
-        setCommandOpen(false);
-      },
-    },
-    {
-      id: "pref-lang",
-      group: cp.groups.preferences,
-      label: cp.actions.toggleLang,
-      icon: Globe,
-      action: () => {
-        cycleLang();
-        setCommandOpen(false);
-      },
-    },
-  ];
-
-  const filteredCommands = commandItems.filter((item) =>
-    item.label.toLowerCase().includes(searchQuery.toLowerCase())
-  );
 
   return (
     <header
@@ -431,34 +209,6 @@ const Header: React.FC<HeaderProps> = ({ lang: langProp, content }) => {
             {content.nav.contact}
           </Link>
 
-          {/* Raycast / Warp Style Command Bar Trigger (⌘K) */}
-          <button
-            type="button"
-            onClick={() => setCommandOpen(true)}
-            aria-label={
-              content.nav.commandHint ||
-              (lang === "en"
-                ? "Open AI Command Palette"
-                : lang === "ca"
-                  ? "Obrir paleta de comandes IA"
-                  : "Abrir paleta de comandos IA")
-            }
-            className="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-lg bg-[var(--card)] hover:bg-[var(--card-elevated)] border border-[var(--border)] hover:border-[var(--border-strong)] text-xs text-[var(--text-soft)] hover:text-[var(--text)] transition-all"
-          >
-            <Terminal size={13} className="text-[var(--primary)]" aria-hidden="true" />
-            <span className="hidden lg:inline">
-              {content.nav.commandHint ||
-                (lang === "en"
-                  ? "AI Diagnostics"
-                  : lang === "ca"
-                    ? "Diagnòstic IA"
-                    : "Diagnóstico IA")}
-            </span>
-            <kbd className="tactile-kbd">⌘K</kbd>
-          </button>
-
-          <div className="h-4 w-[1px] bg-[var(--border)]" aria-hidden="true" />
-
           {/* Trilingual Segmented Switcher (ES · CA · EN) */}
           <div
             role="group"
@@ -514,20 +264,6 @@ const Header: React.FC<HeaderProps> = ({ lang: langProp, content }) => {
 
         {/* Mobile Controls */}
         <div className="flex md:hidden items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setCommandOpen(true)}
-            aria-label={
-              lang === "en"
-                ? "Open AI Command Palette"
-                : lang === "ca"
-                  ? "Obrir comandes IA"
-                  : "Abrir comandos IA"
-            }
-            className="p-2 rounded-lg bg-[var(--card)] border border-[var(--border)] text-[var(--text-soft)]"
-          >
-            <Terminal size={18} className="text-[var(--primary)]" aria-hidden="true" />
-          </button>
 
           <button
             type="button"
@@ -652,89 +388,6 @@ const Header: React.FC<HeaderProps> = ({ lang: langProp, content }) => {
           document.body
         )}
 
-      {/* Command Palette Modal (⌘K / Ctrl+K) */}
-      {mounted &&
-        commandOpen &&
-        createPortal(
-          <div
-            className="fixed inset-0 bg-black/75 backdrop-blur-sm z-[9999] flex items-start justify-center pt-20 px-4"
-            onClick={() => setCommandOpen(false)}
-            role="dialog"
-            aria-modal="true"
-            aria-label="AI & Systems Command Palette"
-          >
-            <div
-              className="w-full max-w-xl bg-[var(--card)] border border-[var(--border-strong)] rounded-xl shadow-2xl overflow-hidden animate-fade-in"
-              onClick={(e) => e.stopPropagation()}
-            >
-              {/* Search Input Bar */}
-              <div className="flex items-center gap-3 px-4 py-3.5 border-b border-[var(--border)] bg-[var(--card-elevated)]">
-                <Search
-                  size={16}
-                  className="text-[var(--primary)] flex-shrink-0"
-                  aria-hidden="true"
-                />
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder={cp.placeholder}
-                  aria-label={cp.placeholder}
-                  autoFocus
-                  className="w-full bg-transparent text-sm text-[var(--text)] placeholder-[var(--text-muted)] focus:outline-none font-mono"
-                />
-                <button
-                  type="button"
-                  onClick={() => setCommandOpen(false)}
-                  aria-label="Close command palette"
-                  className="tactile-kbd hover:text-[var(--text)]"
-                >
-                  ESC
-                </button>
-              </div>
-
-              {/* Command List */}
-              <div className="max-h-80 overflow-y-auto p-2 space-y-1">
-                {filteredCommands.length === 0 ? (
-                  <p className="py-8 text-center text-xs font-mono text-[var(--text-muted)]">
-                    {cp.empty}
-                  </p>
-                ) : (
-                  filteredCommands.map((cmd) => {
-                    const Icon = cmd.icon;
-                    return (
-                      <button
-                        key={cmd.id}
-                        type="button"
-                        onClick={cmd.action}
-                        className="w-full flex items-center justify-between gap-3 px-3 py-2.5 rounded-lg text-left text-xs sm:text-sm text-[var(--text-soft)] hover:text-[var(--text)] hover:bg-[var(--card-elevated)] transition-colors group"
-                      >
-                        <span className="flex items-center gap-3 truncate">
-                          <Icon
-                            size={15}
-                            className="text-[var(--primary)] flex-shrink-0"
-                            aria-hidden="true"
-                          />
-                          <span className="truncate">{cmd.label}</span>
-                        </span>
-                        <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--text-muted)] group-hover:text-[var(--accent-violet)] hidden sm:inline">
-                          {cmd.group.split(" ")[0]}
-                        </span>
-                      </button>
-                    );
-                  })
-                )}
-              </div>
-
-              {/* Command Footer Telemetry */}
-              <div className="px-4 py-2.5 border-t border-[var(--border)] bg-[var(--bg)] flex items-center justify-between text-[11px] font-mono text-[var(--text-muted)]">
-                <span>{"IVAN TECH COACH // COCKPIT v2.0"}</span>
-                <span>20+ YRS INFRA · SEC · AI</span>
-              </div>
-            </div>
-          </div>,
-          document.body
-        )}
     </header>
   );
 };

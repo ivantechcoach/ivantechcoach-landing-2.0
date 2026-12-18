@@ -119,18 +119,6 @@ const Hero: React.FC<HeroProps> = ({ lang, content }) => {
 
   const [activeId, setActiveId] = useState<string>(scenarios[0].id);
 
-  // Listen for Command Palette (⌘K) scenario selection events
-  useEffect(() => {
-    const handler = (e: Event) => {
-      const customEvent = e as CustomEvent<{ id?: string }>;
-      if (customEvent.detail?.id) {
-        setActiveId(customEvent.detail.id);
-      }
-    };
-    window.addEventListener("itc:select-scenario", handler);
-    return () => window.removeEventListener("itc:select-scenario", handler);
-  }, []);
-
   const activeScenario =
     scenarios.find((s) => s.id === activeId) || scenarios[0];
 

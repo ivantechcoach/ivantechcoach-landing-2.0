@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import nodemailer from 'nodemailer'
+import { clientIp, isRateLimited } from '@/lib/rate-limit'
 
 // Email template HTML
 function getEmailHTML(name: string, email: string, message: string, timestamp: string): string {
@@ -49,9 +50,23 @@ function escapeHtml(text: string): string {
 }
 
 export async function POST(request: NextRequest) {
+  // 5 envíos por IP cada 10 minutos
+  if (isRateLimited(`contact:${clientIp(request.headers)}`, 5, 10 * 60 * 1000)) {
+    return NextResponse.json(
+      { success: false, error: 'Too many requests. Please try again later.' },
+      { status: 429, headers: { 'Retry-After': '600' } }
+    )
+  }
+
   try {
     const body = await request.json()
-    const { name, email, message } = body
+    const { name, email, message, website } = body
+
+    // Honeypot: los humanos no ven este campo; si llega relleno es un bot.
+    // Se responde éxito para no darle señal de rechazo.
+    if (typeof website === 'string' && website.trim() !== '') {
+      return NextResponse.json({ success: true })
+    }
 
     // Validation
     if (!name || typeof name !== 'string' || name.trim().length < 2) {

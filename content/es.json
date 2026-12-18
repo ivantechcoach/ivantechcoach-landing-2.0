@@ -3,24 +3,7 @@
     "home": "Inicio",
     "about": "Sobre mí",
     "services": "Servicios",
-    "contact": "Contacto",
-    "commandHint": "Comandos y Diagnóstico IA"
-  },
-  "commandPalette": {
-    "placeholder": "Buscar servicio de IA, caso de infraestructura o comando...",
-    "empty": "No se encontraron comandos coincidentes.",
-    "groups": {
-      "aiScenarios": "Simulador de Arquitectura e IA Aplicada",
-      "navigation": "Navegación Directa",
-      "preferences": "Preferencias del Sistema"
-    },
-    "actions": {
-      "toggleTheme": "Alternar Tema (Obsidian Oscuro / Dossier Pergamino)",
-      "toggleLang": "Cambiar Idioma (ES · CA · EN)",
-      "goContact": "Agendar Diagnóstico Técnico e IA",
-      "goServices": "Explorar Matriz de Servicios IA + Sistemas",
-      "goAbout": "Ver Dossier de +20 Años y Certificaciones"
-    }
+    "contact": "Contacto"
   },
   "hero": {
     "badge": "SYS-CORE // +20 AÑOS INFRAESTRUCTURA TI · CIBERSEGURIDAD · IA APLICADA",
