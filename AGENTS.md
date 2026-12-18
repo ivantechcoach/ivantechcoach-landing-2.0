@@ -7,7 +7,7 @@ These rules are mandatory for all AI coding agents (Antigravity, Cursor, Claude 
 ## 1. Supply Chain Security & Package Management (CRITICAL)
 - **STRICTLY `pnpm` ONLY**: Never execute or suggest `npm` or `npx`. Always use `pnpm` and `pnpm dlx`.
 - **Lockfile Hygiene**: Only `pnpm-lock.yaml` is permitted. Never commit `package-lock.json` or `yarn.lock`.
-- **Zero Dependency Bloat**: Do not install new npm packages if existing workspace dependencies (`lucide-react`, `cmdk`, `@radix-ui/*`, `tailwindcss`) or native Web APIs solve the problem.
+- **Zero Dependency Bloat**: Do not install new npm packages if existing workspace dependencies (`lucide-react`, `tailwindcss`) or native Web APIs solve the problem.
 
 ## 2. Cybersecurity, OPSEC & Privacy (OWASP / GDPR)
 - **PII & OPSEC Protection**: Never expose personal phone numbers, residential addresses, private keys, or unredacted local documents (`/CVs/`, `.env*.local`) in client-side code, static assets, or Git commits.
