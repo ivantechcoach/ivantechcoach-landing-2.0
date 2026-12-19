@@ -16,7 +16,7 @@ La interfaz sigue el estándar **`DESIGN.md`** extraído de **[Refero Styles](ht
 
 ## 🖥️ Características Principales de UI/UX
 
-- **Arquitectura Trilingüe Nativa (`ES · CA · EN`)**: Paridad estructural 1:1 entre `content/es.json`, `content/ca.json` y `content/en.json`, detección automática `Accept-Language` en `middleware.ts`, selector táctil segmentado en cabecera y metadatos SEO/OpenGraph (`es_ES`, `ca_ES`, `en_US`).
+- **Arquitectura Trilingüe Nativa (`ES · CA · EN`)**: Paridad estructural 1:1 entre `content/es.json`, `content/ca.json` y `content/en.json`, detección automática `Accept-Language` en `proxy.ts`, selector táctil segmentado en cabecera y metadatos SEO/OpenGraph (`es_ES`, `ca_ES`, `en_US`).
 - **Consola Interactiva de Diagnóstico IA + Sistemas (`Hero.tsx`)**: Simulador en tiempo real con 4 escenarios empresariales verificados (*MOD-01 Datos Cloud & IA Privada*, *MOD-02 Ciberseguridad para IA*, *MOD-03 Hardware AI-Ready vs Cloud* y *MOD-04 Automatización & SOPs IA*).
 - **Paleta de Comandos Estilo Cockpit (`⌘K` / `Ctrl+K` en `Header.tsx`)**: Acceso instantáneo por teclado a diagnósticos de IA, navegación de módulos, alternancia de tema e idioma.
 - **Bento Grid Técnico de Capacidades (`Services.tsx`)**: Matriz de 6 módulos (`SYS-01` a `SYS-06`) con métricas verificadas de impacto y etiquetas de stack técnico.
@@ -26,13 +26,13 @@ La interfaz sigue el estándar **`DESIGN.md`** extraído de **[Refero Styles](ht
   - [`DESIGN.md`](./DESIGN.md): Especificación completa de tokens y reglas visuales.
   - [`AGENTS.md`](./AGENTS.md) y [`.agents/rules/`](./.agents/rules/): Reglas obligatorias de seguridad (OWASP/OPSEC), rendimiento y tipado.
   - [`.agents/skills/`](./.agents/skills/): 4 Skills modulares (`itc-refero-design-system`, `itc-cv-ai-content-guard`, `itc-qa-security-gate`, `itc-obsidian-github-sync`).
-  - [`docs/`](./docs/): Bóveda de documentación estructurada en *Johnny.Decimal* y vinculada en local con **Obsidian** (`D:\obsidian\IvanTechCoach-Web`).
+  - [`docs/`](./docs/): Bóveda de documentación estructurada en *Johnny.Decimal*.
 
 ---
 
 ## 🛠️ Stack Tecnológico
 
-- **Framework**: Next.js 14 (App Router) + React 18
+- **Framework**: Next.js 16 (App Router) + React 19
 - **Tipado**: TypeScript 5 (Strict Mode)
 - **Estilos y Tipografía**: Tailwind CSS + CSS Custom Properties + `Inter` & `JetBrains Mono`
 - **Calidad y Accesibilidad**: ESLint (0 warnings), Jest 30, React Testing Library y `jest-axe` (WCAG 2.1 AA — 9 suites / 51 tests)
